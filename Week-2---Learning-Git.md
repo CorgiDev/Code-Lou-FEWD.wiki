@@ -36,32 +36,62 @@ This guide will step you through some good basics to know for FEWD. For the seco
    4. Check the box beside **Initialize this repository with a README**. 
       1. It is a good idea to have a ReadMe in every project you have.
       2. Don't worry if you accidentally forget to check this now. You can add one later.
-4. Click **Create repository**.
+4. Click **Create repository**. You now have your GitHub repo. The page for your GitHub repo will look something like this:</br>![GitHub Repo page](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/RepoPage.PNG?raw=true)
 
-## Set up your folder as a repo.
+## Set up your folder as a repo
 If your repo already has files in it then you can just pull your repo and not do this step. However, it is still good to know how to do this.
 
 1. Navigate to your folder in a terminal window. In this example, I am going to use the folder we created previously on the desktop.
    1. **Make sure you are inside the folder that you want to put your files inside as shown in the screenshot below. Otherwise you can end up adding way more than you mean to.**</br>![Terminal displaying folder location](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitBashFolderLocation.png?raw=true)
 2. Once you have confirmed that you are inside the appropriate folder, type `git init`.
-   1. If you look inside the folder, your previously empty folder will now contain a little folder called **.git**. It is a hidden folder so you may need to turn on the option to view hidden items to see it.
+   1. If you look inside the folder, your previously empty folder will now contain a little folder called **.git**. It is a hidden folder so you may need to turn on the option to view hidden items to see it.</br>![Repo folder with git folder](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/folder-with-git-folder.PNG?raw=true)
 3. Now you can type `git status`, and you should get something similar to the screenshot below.</br>![git status with file not added yet](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatus1.png?raw=true). 
 4. The **index.html** file currently displays as an **Untracked file** because we have to tell the repo settings to track it as part of the repo.
 
 ## Add your folder contents to your repo
-1. We can type `git add index.html` to add the file to the repo. This is often referred to as **staging** a change.
-   1. You can use `git add .` to stage all the contents in the folder, but this is why it is important to make sure you are in the right folder. Otherwise you can end up staging your whole C drive as part of your repo.
+1. We can type `git add <fileName>` to add the file to the repo. This is often referred to as **staging** a change.
+   1. If the filename contains spaces, put quotes("") around the file name.
+   2. It is highly not recommended, but you can TECHNICALLY use `git add .` to stage all the contents in the folder. However, you can end up staging your whole C drive as part of your repo, which is why it is very important to make sure you are in the correct folder in your terminal before running commands.
 2. Do `git status` again, and you will now see your **index.html** file listed as a *tracked* file.</br>![git status with file added](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatusfileadded.png?raw=true). 
 
-## Your First Commit
+## Your first commit
 Commits are very important. They act as save points you can roll back to if you need to. They can save you if you make a bad mistake and need to revert back to a point where you knew things were good.
 
 They are especially important as you get into more complex projects, are working with others, or if you need to do a dreaded *cherry picking* of commits. You have the option of using the `-m` argument to add a message to your commit. Doing so it option, but leaving good commit messages will make you shine more to your colleagues.</br>![git commit](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitcommit.png?raw=true)
-1. . To add a commit, we need to use `git comit -m "Adding index.html"` while we are in the repo folder in the terminal, and press enter.
+1. . To add a commit, we need to use `git comit -m "<message>"` while we are in the repo folder in the terminal, and press enter.
    1. The portion in the quotes after `-m` can be whatever you want it to be, but should be a brief summary of what is changed. Preferably no more than 1 to 2 sentences in length.
 2. Now we can connect our local repo to our GitHub repo location.
 
-## Connecting to a remote repo
+## Associating your local repo to a remote repo
 
 A **remote** repository is something like GitHub. It is where you upload your files for safe keeping or sometimes for deployment.
+A **local** repository is the copy of your repo that is located on your desktop.
 
+**NOTE:** Make sure you have your GitHub username/password before you start this as they will be required.
+
+When you create a folder on your desktop, and want to upload it to a remote repo, you must:
+
+1. Set up the folder containing the files you want to upload using the `git init` command as described in the **Set up your folder as a repo** seciton.
+2. Add any files with the `git add *<fileName>*` command as described in the **Add folder contents to your repo** section.
+3. Commit those changes using the `git commit -m *"<message>"*` described in the **Your first commit** section.
+4. For the next part we need to url for the GitHub repo. 
+   1. There is no guarantee that this url is the same as the one in the web address bar for the repo.
+   2. The safest way to make sure you get the right url, is to go to your repo's page in GitHub.
+   3. Click the **Clone or download** button.
+   4. Click the **clipboard** icon or manually highlight and copy the url provided.</br>![git repo url](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/github-repo-url.png?raw=true)
+5. Back in the terminal window that is displaying your repo folder, you will need to use the `git remote add origin *<GitHubURL>*` as shown in the screenshot below.</br>![git add remote origin](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/git-remote-add.png?raw=true)
+6. There are a couple of commands you can use to confirm you successfully added a remote.
+   1. Run the `git remote` command again with no additional arguments afterwards. This will list `origin` if successful.
+      1. It is not always labeled as `origin`, but this is generally what it will be called.
+   2. Run the `git remote -v` command to list what url is set as the `fetch` url and the `push` url.
+      1. These should generally be the same url.
+7. You are now connected and ready to push your files to the repo.
+
+## Pushing your local repo to your remote repo
+
+Now it is finally time to add the files you worked on to your repo. This is generally referred to as **pushing** to a repo.
+
+1. Back in the terminal window that is displaying your repo folder, run `git status` again just to verify that all the files in your repo folder is added/committed.</br>![git status with file added](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatusfileadded.png?raw=true). 
+2. As long as your changes are added, you can then use the `git push <remote> <branch>` command as shown in the screenshot below. 
+   1. Your `remote` will be the name you gave when you associated your local repo with your remote repo.
+   2. By default, your main branch is often known as your `master` branch.
