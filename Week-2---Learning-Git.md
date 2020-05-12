@@ -1,6 +1,12 @@
-# May 2020 FEWD Tuesday - Week 2
+# Code Louisville FEWD - Week 2
 
 **UNDER CONSTRUCTION! Not complete.**
+
+This guide will step you through some good basics to know for FEWD. For the second week, we will start with some GitHub and Git basics. 
+
+*Git* is a commonly used, open source *Version Control System* (VCS). 
+
+*GitHub* is a web-based repo hosting service that uses *Git* at its heart. It takes Git and builds upon it with a web interface users can interact with in the browser and some of their own features.
 
 ## Treehouse courses due this week
 - [Introduction to Git](https://teamtreehouse.com/library/introduction-to-git)

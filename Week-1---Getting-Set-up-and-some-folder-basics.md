@@ -1,6 +1,6 @@
-# May 2020 FEWD Tuesday - Week 1
+# Code Louisville FEWD - Week 1
 
-This guide will step you through some good basics to know for FEWD.
+This guide will step you through some good basics to know for FEWD. For the first week, we will start with the basics of getting the software you need. Then we will cover some basics of folder management, terminal usage, and file creation.
 
 ## Treehouse courses due this week
 - [Introducing the VS Code Text Editors](https://teamtreehouse.com/library/introducing-the-vs-code-text-editor)
