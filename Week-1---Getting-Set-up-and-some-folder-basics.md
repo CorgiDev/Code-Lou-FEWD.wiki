@@ -2,6 +2,15 @@
 
 This guide will step you through some good basics to know for FEWD.
 
+## Treehouse courses due this week
+- [Introducing the VS Code Text Editors](https://teamtreehouse.com/library/introducing-the-vs-code-text-editor)
+- [CSS Layout Basics](https://teamtreehouse.com/library/css-layout-basics)
+- [Introduction to the Terminal](https://teamtreehouse.com/library/introduction-to-the-terminal)
+
+## Treehouse courses due by next class
+- [Introduction to Git](https://teamtreehouse.com/library/introduction-to-git)
+- [GitHub Basics](https://teamtreehouse.com/library/github-basics)
+
 ## Download locations for Recommended Software
 - **[Visual Studio Code aka VS Code](https://code.visualstudio.com/):**
     - Visual Studio Code is an IDE, or Integrated Development Environment. This basically means it is a fancy text editor meant to help you better work with files relating to programming.
@@ -43,4 +52,49 @@ Make sure to pay good attention to the [Introudction to the Terminal](https://te
  ![Terminal displaying folder location](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitBashFolderLocation.png?raw=true)
 
 This means that commands you run will affect that folder unless you add arguments to change the target folder.
-https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/Git4Windows.png?raw=true
+
+## Add a file to your new folder
+Let's add a file to our future repo folder.
+1. Open **Visual Studio Code (VS Code)** by opening the **Start Menu** and searching for it by typing **Code**. Then select **Visual Studio Code** when it comes up in the results.
+2. Once you have VS Code open, we need to open your new repo folder. To do this, you can:
+   1. Click the **Open folder** link on the **Welcome** window that first appears.
+   2. **Or alternatively,** click **File** and then **Open** from the menu along the top of the window.</br>
+ ![Open Folder menu in VS Code](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/VSCodeOpenFolder.PNG?raw=true)
+3. An **Open folder** window will appear. From here, you will need to navigate to inside the repo folder. Then click the **Select folder** button.</br>
+ ![Select a folder in VS Code](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/SelectFolderVSCode.png?raw=true)
+4. Close the **Welcome** tab if it is still open. You don't need it anymore.
+5. In the VS Code window, you will now see the name of the folder in a column on the left-hand side. There will be nothing under the name since there are no files in the folder yet.
+   1. The *.git* folder does not show up since it is hidden, and merely used by Git to set various settings rather than part of your project itself.
+6. Hover over the folder name in VS Code, and some icons will appear.
+7. From there, click the icon that looks like a page with a + symbol on it. You should see a message that says *New file* when you hover over it.
+8. This will create a new file with no name. Type **index.html** for the name and them press the **Enter** key on your keyboard, or click elsewhere in VS Code.
+9. You have now created your first file in your future repo.</br>![Creating a new file in VS Code](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/CreateNewFile.PNG?raw=true)
+</br>
+
+## Making your first html page
+Now we are going to create our first viewable web page.
+1. In VS Code, double-click the **index.html** file to open it.
+2. Paste in the text below and then save the file using **ctrl + s** on your keyboard, or by clicking **File** and then **Save** from the top menu bar.
+```html
+    <!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Document</title>
+        </head>
+        <body>
+            <h1>Hello World. I'm part of Code Louisville! Congrats on starting your programming journey!</h1>
+        </body>
+    </html>
+```
+3. Right-click on your **index.html** file in VS Code and select **Reveal in File Explorer**.</br>![Reveal in File Explorer context menu](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/reveal-in-file-explorer.PNG?raw=true)
+4. This will open the folder and allow you to double-click the file there to open it in a browser. If successful, it should look something like the screenshot below.
+![New webpage preview in browser](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/yournewwebpage.png?raw=true)
+
+## The more you know
+The `lang` attribute within the `html` tag has a special benefit for Accessibility. The lang attribute can affect how a screen reader pronounces some words, which can impact how well a user comprehends your site. It can also impact translation programs to some degree. 
+
+The `lang` attribute in your `html` tag, should be representative of the primary language of your page. If you have parts of a page that differ from the one in your `html` tag, you can set a different `lang` attribute on other kinds of tags. Check out the W3C article on *[Declaring language in HTML](https://www.w3.org/International/questions/qa-html-language-declarations)* if you are interested in learning more.
+
+**Congrats on learning so much during your first week!** Keep it up, and don't be afraid to reach out to mentors during class or in Slack if you need any assistance.
