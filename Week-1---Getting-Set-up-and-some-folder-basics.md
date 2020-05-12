@@ -23,7 +23,7 @@ Windows may pop up asking you to approve the install. They should display the pr
 ## Create your first local repo folder
 The following instructions will be directed at Windows users. However, if you have a Mac, one of the mentors can help.
 1. Install the programs listed above first, and restart if requested.
-1. Next make a folder on your desktop named **May 2020 FEWD**.
+2. Next make a folder on your desktop named **May 2020 FEWD**.
    1. Right-click on your desktop.
    2. From the menu that appears, select **New** and then **Folder**.
    3. When the folder appears, the name should be highlighted. Type the new name **May 2020 FEWD**, and then press the **Enter** button on your keyboard.</br> ![Folder creation and naming](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/folder-renaming.png?raw=true)
