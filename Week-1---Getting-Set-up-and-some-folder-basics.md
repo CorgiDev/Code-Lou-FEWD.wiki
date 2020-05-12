@@ -6,7 +6,8 @@ This guide will step you through some good basics to know for FEWD.
 - **[Visual Studio Code aka VS Code](https://code.visualstudio.com/):** 
     - Visual Studio Code is an IDE, or Integrated Development Environment. This basically means it is a fancy text editor meant to help you better work with files relating to programming.
     - The version for your OS should automatically display on the download button, but you can click the downward-pointing arrow next to the download button to select a different version if needed.
-    - If you select a different version, make sure to select the link under the *Stable* column, and not the *Insider* column.</br>![VSCode Download button image](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/vscode-download-button.png?raw=true)
+    - If you select a different version, make sure to select the link under the *Stable* column, and not the *Insider* column.</br>
+    ![VSCode Download button image](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/vscode-download-button.png?raw=true)
 - **[NotePad++](https://notepad-plus-plus.org/downloads/):** 
     - Select the version listed at the top on this page.</br>
     ![Notepad++ Download page](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/Notepad++.png?raw=true)
