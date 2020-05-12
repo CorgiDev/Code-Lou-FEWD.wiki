@@ -97,11 +97,15 @@ Now it is finally time to add the files you worked on to your repo. This is gene
    1. Your `remote` will be the name you gave when you associated your local repo with your remote repo.
    2. By default, your main branch is often known as your `master` branch.</br>![git push](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/git-push.png?raw=true)
    3. Congrats!!! You now have a repo with files in. You can go to the GitHub page for your repo to see that you file is now uploaded. 
-      1. You can also click on the **1 commit** link to view the commit we previously made.</br>![git repo with files](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitHubRepo-WithFiles.png?raw=true)</br>![git commits on GitHub](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitCommitsInGitHub.png?raw=true)
+      1. You can also click on the **1 commit** link to view the commit we previously made.
+      ![git repo with files](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitHubRepo-WithFiles.png?raw=true)
+      ![git commits on GitHub](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitCommitsInGitHub.png?raw=true)
 
 ## VS Code Shortcuts
 
-You survived all of that. Now we are going to show you some shortcuts by adding a ReadMe file.
+You survived all of that. Now we are going to show you some shortcuts by adding a ReadMe file, and the basic file structure for a FEWD project.
+
+### Creating a ReadMe
 1. Create a new file in VS Code named *ReadMe.md* using the method described during Week 1.
 2. The *.md* on the file name indicates that this is a *Markdown* file.
    1. You can use HTML in a Markdown file, but not the same way as you would in a regular HTML file.
@@ -110,4 +114,29 @@ You survived all of that. Now we are going to show you some shortcuts by adding 
       1. [GitHub Markdown Cheatsheet PDF file](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
       2. [Markdown Guide Cheatsheet](https://www.markdownguide.org/cheat-sheet/)
    4. For this we are going to start simple, and then you can build it out to match your needs. The example below can be a great template for your FEWD project.
-   5. d
+      ```
+      # Project Title
+      Description here.
+
+      ## Features Included
+      1. Feature 1
+      2. Feature 2
+      3. Feature 3
+
+      ## How to Run the Project
+      1. Open the root folder of the project.
+      2. Open the index.html file in a web browser.
+      ```
+   5. Save your file once you have pasted in the code and edited it how you want it.
+
+### Create a basic FEWD project file structure
+Now we want to create a basic file structure for the project similar to the one shown below.
+
+![git repo with files](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/basic-folder-structure.png?raw=true)
+I am going to use this to show you 2 methods of doing this.
+
+**The VS Code way** to create new files and folders, would be to use the **New File** button shown previously, or the **New Folder** button located right beside it. You can also right-click in the blank space beneath your existing folders/files in VS Code, and a context menu will display. From there you can select **New File** or **New Folder** to create either item.
+
+The **Terminal** way is to use bash commands.
+- `mkdir <folderName>` : will create a folder named whatever name you want as long as your OS allows it. Make sure to put quotes around it if there are spaces in the name.
+- 
