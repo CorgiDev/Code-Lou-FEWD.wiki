@@ -61,7 +61,7 @@ If your repo already has files in it then you can just pull your repo and not do
 ## Your first commit
 Commits are very important. They act as save points you can roll back to if you need to. They can save you if you make a bad mistake and need to revert back to a point where you knew things were good.
 
-They are especially important as you get into more complex projects, are working with others, or if you need to do a dreaded *cherry picking* of commits. You have the option of using the `-m` argument to add a message to your commit. Doing so it option, but leaving good commit messages will make you shine more to your colleagues.</br>![git commit](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitcommit.png?raw=true)
+They are especially important as you get into more complex projects, are working with others, or if you need to do a dreaded *cherry picking* of commits. You have the option of using the `-m` argument to add a message to your commit. Doing so it option, but leaving good commit messages will make you shine more to your colleagues.</br>![git commit](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitcommit.PNG?raw=true)
 1. . To add a commit, we need to use `git comit -m "<message>"` while we are in the repo folder in the terminal, and press enter.
    1. The portion in the quotes after `-m` can be whatever you want it to be, but should be a brief summary of what is changed. Preferably no more than 1 to 2 sentences in length.
 2. Now we can connect our local repo to our GitHub repo location.
@@ -82,8 +82,8 @@ When you create a folder on your desktop, and want to upload it to a remote repo
    1. There is no guarantee that this url is the same as the one in the web address bar for the repo.
    2. The safest way to make sure you get the right url, is to go to your repo's page in GitHub.
    3. Click the **Clone or download** button.
-   4. Click the **clipboard** icon or manually highlight and copy the url provided.</br>![git repo url](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/github-repo-url.png?raw=true)
-5. Back in the terminal window that is displaying your repo folder, you will need to use the `git remote add origin *<GitHubURL>*` as shown in the screenshot below.</br>![git add remote origin](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/git-remote-add.png?raw=true)
+   4. Click the **clipboard** icon or manually highlight and copy the url provided.</br>![git repo url](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/github-repo-url.PNG?raw=true)
+5. Back in the terminal window that is displaying your repo folder, you will need to use the `git remote add origin *<GitHubURL>*` as shown in the screenshot below.</br>![git add remote origin](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/git-remote-add.PNG?raw=true)
 6. There are a couple of commands you can use to confirm you successfully added a remote.
    1. Run the `git remote` command again with no additional arguments afterwards. This will list `origin` if successful.
       1. It is not always labeled as `origin`, but this is generally what it will be called.
