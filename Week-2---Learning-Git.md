@@ -37,7 +37,7 @@ This guide will step you through some good basics to know for FEWD. For the seco
       1. It is a good idea to have a ReadMe in every project you have.
       2. Don't worry about adding a ReadMe now though because it could cause problems when we go to push our local files up.
       3. You can add one later very easily.
-4. Click **Create repository**. You now have your GitHub repo. The page for your GitHub repo will look something like this:</br>![GitHub Repo page](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/RepoPage.PNG?raw=true)
+4. Click **Create repository**. You now have your GitHub repo. The page for your GitHub repo will look something like this: </br>![GitHub Repo page](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/RepoPage.PNG?raw=true)
 
 ## Set up your folder as a repo
 If your repo already has files in it then you can just pull your repo and not do this step. However, it is still good to know how to do this.
@@ -47,7 +47,9 @@ If your repo already has files in it then you can just pull your repo and not do
 2. Once you have confirmed that you are inside the appropriate folder, type `git init`.
    1. If you look inside the folder, your previously empty folder will now contain a little folder called **.git**. It is a hidden folder so you may need to turn on the option to view hidden items to see it.</br>![Repo folder with git folder](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/folder-with-git-folder.PNG?raw=true)
 3. Now you can type `git status`, and you should get something similar to the screenshot below. 
+   
 ![git status with file not added yet](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatus1.png?raw=true)
+
 4. The **index.html** file currently displays as an **Untracked file** because we have to tell the repo settings to track it as part of the repo.
 
 ## Add your folder contents to your repo
