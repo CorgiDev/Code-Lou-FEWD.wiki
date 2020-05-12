@@ -46,7 +46,8 @@ If your repo already has files in it then you can just pull your repo and not do
    1. **Make sure you are inside the folder that you want to put your files inside as shown in the screenshot below. Otherwise you can end up adding way more than you mean to.**</br>![Terminal displaying folder location](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitBashFolderLocation.png?raw=true)
 2. Once you have confirmed that you are inside the appropriate folder, type `git init`.
    1. If you look inside the folder, your previously empty folder will now contain a little folder called **.git**. It is a hidden folder so you may need to turn on the option to view hidden items to see it.</br>![Repo folder with git folder](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/folder-with-git-folder.PNG?raw=true)
-3. Now you can type `git status`, and you should get something similar to the screenshot below.</br>![git status with file not added yet](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatus1.png?raw=true). 
+3. Now you can type `git status`, and you should get something similar to the screenshot below. 
+![git status with file not added yet](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatus1.png?raw=true)
 4. The **index.html** file currently displays as an **Untracked file** because we have to tell the repo settings to track it as part of the repo.
 
 ## Add your folder contents to your repo
