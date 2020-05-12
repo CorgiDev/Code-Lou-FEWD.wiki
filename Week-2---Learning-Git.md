@@ -33,9 +33,10 @@ This guide will step you through some good basics to know for FEWD. For the seco
       1. You can change this later, but it can cause problems if you change it and then try to push to the repo with a folder linked originally to the old name.
    2. **Description**: Type a short description for your repo. This can be changed at any time with no issues.
    3. You will see the option for the repo to be **public** or **private**. Make sure that your repo you put your project in is set to public so that your mentors can view it to grade it. This can be changed later if needed.
-   4. Check the box beside **Initialize this repository with a README**. 
+   4. **DO NOT** check the box beside **Initialize this repository with a README**. 
       1. It is a good idea to have a ReadMe in every project you have.
-      2. Don't worry if you accidentally forget to check this now. You can add one later.
+      2. Don't worry about adding a ReadMe now though because it could cause problems when we go to push our local files up.
+      3. You can add one later very easily.
 4. Click **Create repository**. You now have your GitHub repo. The page for your GitHub repo will look something like this:</br>![GitHub Repo page](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/RepoPage.PNG?raw=true)
 
 ## Set up your folder as a repo
@@ -94,4 +95,19 @@ Now it is finally time to add the files you worked on to your repo. This is gene
 1. Back in the terminal window that is displaying your repo folder, run `git status` again just to verify that all the files in your repo folder is added/committed.</br>![git status with file added](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatusfileadded.png?raw=true). 
 2. As long as your changes are added, you can then use the `git push <remote> <branch>` command as shown in the screenshot below. 
    1. Your `remote` will be the name you gave when you associated your local repo with your remote repo.
-   2. By default, your main branch is often known as your `master` branch.
+   2. By default, your main branch is often known as your `master` branch.</br>![git push](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/git-push.png?raw=true)
+   3. Congrats!!! You now have a repo with files in. You can go to the GitHub page for your repo to see that you file is now uploaded. 
+      1. You can also click on the **1 commit** link to view the commit we previously made.</br>![git repo with files](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitHubRepo-WithFiles.png?raw=true)</br>![git commits on GitHub](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitCommitsInGitHub.png?raw=true)
+
+## VS Code Shortcuts
+
+You survived all of that. Now we are going to show you some shortcuts by adding a ReadMe file.
+1. Create a new file in VS Code named *ReadMe.md* using the method described during Week 1.
+2. The *.md* on the file name indicates that this is a *Markdown* file.
+   1. You can use HTML in a Markdown file, but not the same way as you would in a regular HTML file.
+   2. **Instead**, you will use *Markdown* syntax.
+   3. There are a variety of resources for how to write in Markdown, including some from GitHub. Take a moment to look at them.
+      1. [GitHub Markdown Cheatsheet PDF file](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+      2. [Markdown Guide Cheatsheet](https://www.markdownguide.org/cheat-sheet/)
+   4. For this we are going to start simple, and then you can build it out to match your needs. The example below can be a great template for your FEWD project.
+   5. d
