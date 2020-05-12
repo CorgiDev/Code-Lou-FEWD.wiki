@@ -64,7 +64,6 @@ Let's add a file to our future repo folder.
  ![Select a folder in VS Code](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/SelectFolderVSCode.png?raw=true)
 4. Close the **Welcome** tab if it is still open. You don't need it anymore.
 5. In the VS Code window, you will now see the name of the folder in a column on the left-hand side. There will be nothing under the name since there are no files in the folder yet.
-   1. Ignore the *.git* folder. That is for week 2. You will NOT see it in your folder currently.
 6. Hover over the folder name in VS Code, and some icons will appear.
 7. From there, click the icon that looks like a page with a + symbol on it. You should see a message that says *New file* when you hover over it.
 8. This will create a new file with no name. Type **index.html** for the name and them press the **Enter** key on your keyboard, or click elsewhere in VS Code.
