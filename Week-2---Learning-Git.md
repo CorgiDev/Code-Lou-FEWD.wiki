@@ -30,11 +30,30 @@
       2. Don't worry if you accidentally forget to check this now. You can add one later.
 4. Click **Create repository**.
 
-## Connect your local folder to your empty repo
+## Set up your folder as a repo.
 If your repo already has files in it then you can just pull your repo and not do this step. However, it is still good to know how to do this.
 
 1. Navigate to your folder in a terminal window. In this example, I am going to use the folder we created previously on the desktop.
-   1. **Make sure you are inside the folder that you want to put your files inside. Otherwise you can end up adding way more than you mean to.**</br>![Terminal displaying folder location](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitBashFolderLocation.png?raw=true)
+   1. **Make sure you are inside the folder that you want to put your files inside as shown in the screenshot below. Otherwise you can end up adding way more than you mean to.**</br>![Terminal displaying folder location](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitBashFolderLocation.png?raw=true)
 2. Once you have confirmed that you are inside the appropriate folder, type `git init`.
    1. If you look inside the folder, your previously empty folder will now contain a little folder called **.git**. It is a hidden folder so you may need to turn on the option to view hidden items to see it.
-3. s
+3. Now you can type `git status`, and you should get something similar to the screenshot below.</br>![git status with file not added yet](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatus1.png?raw=true). 
+4. The **index.html** file currently displays as an **Untracked file** because we have to tell the repo settings to track it as part of the repo.
+
+## Add your folder contents to your repo
+1. We can type `git add index.html` to add the file to the repo. This is often referred to as **staging** a change.
+   1. You can use `git add .` to stage all the contents in the folder, but this is why it is important to make sure you are in the right folder. Otherwise you can end up staging your whole C drive as part of your repo.
+2. Do `git status` again, and you will now see your **index.html** file listed as a *tracked* file.</br>![git status with file added](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatusfileadded.png?raw=true). 
+
+## Your First Commit
+Commits are very important. They act as save points you can roll back to if you need to. They can save you if you make a bad mistake and need to revert back to a point where you knew things were good.
+
+They are especially important as you get into more complex projects, are working with others, or if you need to do a dreaded *cherry picking* of commits. You have the option of using the `-m` argument to add a message to your commit. Doing so it option, but leaving good commit messages will make you shine more to your colleagues.</br>![git commit](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitcommit.png?raw=true)
+1. . To add a commit, we need to use `git comit -m "Adding index.html"` while we are in the repo folder in the terminal, and press enter.
+   1. The portion in the quotes after `-m` can be whatever you want it to be, but should be a brief summary of what is changed. Preferably no more than 1 to 2 sentences in length.
+2. Now we can connect our local repo to our GitHub repo location.
+
+## Connecting to a remote repo
+
+A **remote** repository is something like GitHub. It is where you upload your files for safe keeping or sometimes for deployment.
+
