@@ -1,5 +1,7 @@
 # May 2020 FEWD Tuesday - Week 2
 
+**UNDER CONSTRUCTION! Not complete.**
+
 ## Treehouse courses due this week
 - [Introduction to Git](https://teamtreehouse.com/library/introduction-to-git)
 - [GitHub Basics](https://teamtreehouse.com/library/github-basics)
