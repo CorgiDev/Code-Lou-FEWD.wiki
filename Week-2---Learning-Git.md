@@ -56,7 +56,7 @@ If your repo already has files in it then you can just pull your repo and not do
 1. We can type `git add <fileName>` to add the file to the repo. This is often referred to as **staging** a change.
    1. If the filename contains spaces, put quotes("") around the file name.
    2. It is highly not recommended, but you can TECHNICALLY use `git add .` to stage all the contents in the folder. However, you can end up staging your whole C drive as part of your repo, which is why it is very important to make sure you are in the correct folder in your terminal before running commands.
-2. Do `git status` again, and you will now see your **index.html** file listed as a *tracked* file.</br>![git status with file added](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/gitstatusfileadded.png?raw=true). 
+2. Do `git status` again, and you will now see your **index.html** file listed as a *tracked* file.</br>![git status with file added](https://github.com/CorgiDev/Code-Lou-FEWD/blob/master/wikiImages/gitstatus1.PNG?raw=true). 
 
 ## Your first commit
 Commits are very important. They act as save points you can roll back to if you need to. They can save you if you make a bad mistake and need to revert back to a point where you knew things were good.
