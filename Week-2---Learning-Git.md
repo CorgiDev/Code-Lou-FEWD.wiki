@@ -15,7 +15,7 @@
 
 ## Creating a GitHub Account
 1. Navigate to www.GitHub.com and click the **Sign up** link at the top of the page.
-   1. *If you already have an account*, skip to step.
+   1. *If you already have an account*, skip to the **Create your first GitHub Repo** section.
 2. Fill in the details on the sign up form and submit it. 
    1. You will need to confirm your email address to get full use of GitHub's free features.
 
