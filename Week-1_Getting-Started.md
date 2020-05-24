@@ -15,18 +15,18 @@ This guide will step you through some good basics to know for FEWD. For the firs
     - The version for your OS should automatically display on the download button, but you can click the downward-pointing arrow next to the download button to select a different version if needed.
     - If you select a different version, make sure to select the link under the *Stable* column, and not the *Insider* column.
 
-        ![VSCode Download button image](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/vscode-download-button.png?raw=true)
+        ![VSCode Download button image](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/vscode-download-button.png?raw=true)
 
 - **[NotePad++](https://notepad-plus-plus.org/downloads/):** 
     - Select the version listed at the top on this page.
 
-    ![Notepad++ Download page](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/Notepad++.png?raw=true)
+    ![Notepad++ Download page](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/Notepad++.png?raw=true)
 
 - **[Git for Windows](https://gitforwindows.org/):** 
     - This is just for Windows Users. Mac OSX has *Terminal*, which can already handle Git commands.
     - Git for Windows provides you with a nice Bash terminal for easier use of Git commands outside Visual Studio Code (VS Code).
     
-    ![Git for Windows download page](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/Git4Windows.png?raw=true)
+    ![Git for Windows download page](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/Git4Windows.png?raw=true)
 
 **Important Notes** </br>
 For all of these downloads, just click Next until you can click Finish on the installs. Don't worry about selecting any special settings.
@@ -41,7 +41,7 @@ The following instructions will be directed at Windows users. However, if you ha
    2. From the menu that appears, select **New** and then **Folder**.
    3. When the folder appears, the name should be highlighted. Type the new name **May 2020 FEWD**, and then press the **Enter** button on your keyboard.
    
-   ![Folder creation and naming](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/folder-renaming.png?raw=true)
+   ![Folder creation and naming](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/folder-renaming.png?raw=true)
    
 ## Navigating to the folder in a Terminal
 You have 2 ways you can proceed past this point. The longer way would be to open a terminal window, Git for Windows, and then navigate to the folder manually using various commands. 
@@ -53,13 +53,13 @@ Make sure to pay good attention to the [Introudction to the Terminal](https://te
 1. Go to your desktop and open the **May 2020 FEWD** folder you created.
 2. Currently the folder is empty, right-click the blank white space in the middle of the folder window, and select *Git Bash Here*.
    
-   ![Git Bash Here menu option](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/GitBashHere.png?raw=true)
+   ![Git Bash Here menu option](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitBashHere.png?raw=true)
 
 3. A **Git** window will open, and you will notice a couple of things about it if you opened it correctly.
    1. There will be a dollar sign that indicates a new line for you to type commands on.
    2. The line above that will display some information about your computer with the file path located at the end. If opened correctly, your folder's name should display at the end.
 
- ![Terminal displaying folder location](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/GitBashFolderLocation.png?raw=true)
+ ![Terminal displaying folder location](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/GitBashFolderLocation.png?raw=true)
 
 This means that commands you run will affect that folder unless you add arguments to change the target folder.
 
@@ -70,11 +70,11 @@ Let's add a file to our future repo folder.
    1. Click the **Open folder** link on the **Welcome** window that first appears.
    2. **Or alternatively,** click **File** and then **Open** from the menu along the top of the window.
 
- ![Open Folder menu in VS Code](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/VSCodeOpenFolder.PNG?raw=true)
+ ![Open Folder menu in VS Code](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/VSCodeOpenFolder.PNG?raw=true)
 
 3. An **Open folder** window will appear. From here, you will need to navigate to inside the repo folder. Then click the **Select folder** button.
 
- ![Select a folder in VS Code](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/SelectFolderVSCode.png?raw=true)
+ ![Select a folder in VS Code](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/SelectFolderVSCode.png?raw=true)
 
 4. Close the **Welcome** tab if it is still open. You don't need it anymore.
 5. In the VS Code window, you will now see the name of the folder in a column on the left-hand side. There will be nothing under the name since there are no files in the folder yet.
@@ -83,7 +83,7 @@ Let's add a file to our future repo folder.
 8. This will create a new file with no name. Type **index.html** for the name and them press the **Enter** key on your keyboard, or click elsewhere in VS Code.
 9. You have now created your first file in your future repo.
 
-![Creating a new file in VS Code](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/CreateNewFile.PNG?raw=true)
+![Creating a new file in VS Code](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/CreateNewFile.PNG?raw=true)
 
 ## Making your first html page
 Now we are going to create our first viewable web page.
@@ -104,11 +104,11 @@ Now we are going to create our first viewable web page.
 ```
 1. Right-click on your **index.html** file in VS Code and select **Reveal in File Explorer**.
 
-![Reveal in File Explorer context menu](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/reveal-in-file-explorer.PNG?raw=true)
+![Reveal in File Explorer context menu](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/reveal-in-file-explorer.PNG?raw=true)
 
 2. This will open the folder and allow you to double-click the file there to open it in a browser. If successful, it should look something like the screenshot below.
 
-![New webpage preview in browser](https://github.com/CodeLouisville/Front-End-Wiki/blob/master/wikiImages/yournewwebpage.png?raw=true)
+![New webpage preview in browser](https://github.com/CorgiDev/May-2020-FEWD-Tuesday/blob/master/wikiImages/yournewwebpage.png?raw=true)
 
 ## The more you know
 The `lang` attribute within the `html` tag has a special benefit for Accessibility. The lang attribute can affect how a screen reader pronounces some words, which can impact how well a user comprehends your site. It can also impact translation programs to some degree. 
