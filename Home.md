@@ -1,3 +1,10 @@
+## Table of Contents
+- [Introduction](#Introduction)
+- [Pre-Work Review](#Pre-Work-Review)
+- [Syllabus](#Syllabus)
+- [Project Requirements](#Project-Requirements)
+
+## Introduction
 Welcome to a Front-End Web Development wiki directed at helping Code Louisville students! To the right, you will see a menu with a list of links. There will be links for each week that we make a Wiki page for. I will try to get out a new page before class each week.
 
 ## Pre-Work Review
