@@ -34,6 +34,6 @@
 
 ## JavaScript Numbers
 - [Mozilla Developer Network Basic Math in JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Math)
-- [W3Schools JavaScript Arthmetic](https://www.w3schools.com/js/js_arithmetic.asp)
+- [W3Schools JavaScript Arithmetic](https://www.w3schools.com/js/js_arithmetic.asp)
 - [W3Schools JavaScript Math Object](https://www.w3schools.com/js/js_math.asp)
 - [How To Do Math in JavaScript with Operators](https://www.digitalocean.com/community/tutorials/how-to-do-math-in-javascript-with-operators)
