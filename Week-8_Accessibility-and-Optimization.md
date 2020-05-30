@@ -1,4 +1,12 @@
-**UNDER CONSTRUCTION! Not complete.**
+## Table of Contents
+- [Treehouse courses due this week](#treehouse-courses-due-this-week)
+- [Treehouse courses due by next class](#treehouse-courses-due-by-next-class)
+- [Optional Treehouse Courses](#optional-treehouse-courses)
+- [Additional Recommended Courses](#additional-recommended-courses)
+- [What to expect after Week 8](#what-to-expect-after-week-8)
+- [Project Requirements](#project-requirements)
+   - [Due Dates](#due-dates)
+- [After graduation](#after-graduation)
 
 ## Treehouse courses due this week
 - [Web Accessibility Compliance](https://teamtreehouse.com/library/web-accessibility-compliance)
@@ -33,7 +41,6 @@ Your project is due **by 12pm (Noon)** EST the last Friday of the class. Late su
 **May 2020 Session**: This means 12pm (Noon) EST on Friday, July 31st, 2020.
 
 ## After graduation
-
 After graduation, you will need to attend a **Job Readiness Workshop** in order to get added to the **Jobs** channel in the Code Louisville Slack *if you have not already*.
 
 You should also strongly consider signing up for a 1-on-1 meeting with the Student Success Coordinator for help going over your resume and LinkedIn, help deciding how to approach your job hunt, and deciding your next learning steps.
