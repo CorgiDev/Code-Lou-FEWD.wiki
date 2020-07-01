@@ -18,10 +18,12 @@
 ## I
 ## J
 - **JS** : JavaScript
+- **JSON** : stands for **JavaScript Object Notation**. According to [www.json.org](https://www.json.org/json-en.html), JSON is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language Standard ECMA-262 3rd Edition - December 1999. JSON is a text format that is completely language independent but uses conventions that are familiar to programmers of the C-family of languages, including C, C++, C#, Java, JavaScript, Perl, Python, and many others. These properties make JSON an ideal data-interchange language.
 ## K
 ## L
 ## M
-- **MDN** - Mozilla Developer Network (https://developer.mozilla.org/)
+- **MDN** : Mozilla Developer Network (https://developer.mozilla.org/)
+- **MVP** : In the dev world, this acronym is often used to indicate a **Minimum Viable Product**, or the minimum functionality a feature and/or product must have to be released. For example, the Project requirements represent the **MVP** needed for your project to pass.
 ## N
 ## O
 ## P
@@ -35,5 +37,7 @@
 - **VS** : Visual Studio
 ## W
 ## X
+- **XAML** - Stands for **Extensible Application Markup Language**. It was developed by Microsoft, which states that "XAML is a declarative markup language." You can learn more at [https://docs.microsoft.com/en-us/dotnet/desktop-wpf/fundamentals/xaml](https://docs.microsoft.com/en-us/dotnet/desktop-wpf/fundamentals/xaml).
 ## Y
+- **YAML** : stands for **YAML Ain't Markup Language**. You can learn more at [yaml.org](https://yaml.org/), which states that "YAML is a human friendly data serialization standard for all programming languages."
 ## Z
